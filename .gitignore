@@ -1,0 +1,11 @@
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.tlog
+*.log
+*.manifest
+.ipch
+*.sdf
+*.suo
+.vs/
