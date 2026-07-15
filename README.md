@@ -1,4 +1,4 @@
-# 🫧 Bubble Bliss
+# Bubble Bliss
 
 **Frutiger Aero** interactive bubble-popping relaxation app for Windows.
 
@@ -8,7 +8,7 @@ all wrapped in that nostalgic mid-2000s glassy aesthetic.
 
 ---
 
-## 🇬🇧 English — Build Instructions
+## English — Build Instructions
 
 ### Requirements
 - Windows 10 / 11 (64-bit)
@@ -30,7 +30,7 @@ Just double-click `bubble_bliss.exe`. Click on bubbles to pop them.
 
 ---
 
-## 🇷🇺 Русский — Инструкция по сборке
+## Русский — Инструкция по сборке
 
 ### Требования
 - Windows 10 / 11 (64-bit)
@@ -52,7 +52,7 @@ cl.exe /EHsc /std:c++17 /O2 /MD bubble_bliss.cpp /link /SUBSYSTEM:WINDOWS gdiplu
 
 ---
 
-## 🎨 Frutiger Aero features
+## Frutiger Aero features
 - Translucent glass window with layered transparency
 - Glossy gradient bubbles with rainbow sheen
 - Floating Frutiger Aero leaves
